@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossy Blue Button Kit</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4M4 11.5 12 3.5l8 8"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 6 6L20 6"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+
+<main class="kit">
+  <button class="glass main" type="button" aria-label="Button">BUTTON</button>
+  <button class="glass plus" type="button" aria-label="Add"><svg><use href="#plus"/></svg></button>
+  <button class="glass up" type="button" aria-label="Up"><svg><use href="#up"/></svg></button>
+
+  <button class="glass box box1" type="button" role="checkbox" aria-checked="true" aria-label="Option 1">
+    <svg class="on"><use href="#check"/></svg><svg class="off"><use href="#cross"/></svg>
+  </button>
+  <button class="glass box box2" type="button" role="checkbox" aria-checked="false" aria-label="Option 2">
+    <svg class="on"><use href="#check"/></svg><svg class="off"><use href="#cross"/></svg>
+  </button>
+
+  <button class="switch sw1" type="button" role="switch" aria-checked="false" aria-label="Switch 1">
+    <span class="glass knob"><svg class="on"><use href="#check"/></svg><svg class="off"><use href="#cross"/></svg></span>
+  </button>
+  <button class="switch sw2" type="button" role="switch" aria-checked="true" aria-label="Switch 2">
+    <span class="glass knob"><svg class="on"><use href="#check"/></svg><svg class="off"><use href="#cross"/></svg></span>
+  </button>
+</main>
+<p id="status" aria-live="polite">Click any button</p>
+<script src="js/script.js"></script>
+</body>
+</html>
